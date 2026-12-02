@@ -6,7 +6,7 @@ authors = [{ name = "Siemens" }]
 requires-python = ">=3.10, <4"
 readme = "README.md"
 license = "MIT"
-dependencies = ["cryptography>=50.0.0,<50.1.0"]
+dependencies = ["cryptography>=51.0.0,<51.1.0"]
 
 [dependency-groups]
 dev = [
